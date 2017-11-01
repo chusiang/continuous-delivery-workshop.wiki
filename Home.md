@@ -20,9 +20,10 @@
 
 ### 入門班
 
-1. 若對 Git 不熟可參考凍仁先前的簡報「[Git and Github basic with SourceTree](http://note.drx.tw/2015/05/git-and-github-basic-with-sourcetree.html)」。
-2. 第一階段的練習環境主要使用 Jupyter Notebook 進行操作，在上課之前，還請先看過「
-[怎麼用 Jupyter 操控 Ansible？(localhost) | 現代 IT 人一定要知道的 Ansible 自動化組態技巧](https://chusiang.gitbooks.io/automate-with-ansible/content/07.how-to-practive-the-ansible-with-jupyter1.html)」一文，課堂上不會在 Jupyter 上有多加著墨。
+1. [**建立 GitLab 帳號**](https://gitlab.com/users/sign_in)。
+2. 若對 Git 不熟可參考凍仁先前的簡報「[Git and Github basic with SourceTree](http://note.drx.tw/2015/05/git-and-github-basic-with-sourcetree.html)」。
+3. 第一階段的練習環境主要使用 Jupyter Notebook 進行操作。上課前，請先看過「
+[怎麼用 Jupyter 操控 Ansible？(localhost) | 現代 IT 人一定要知道的 Ansible 自動化組態技巧](https://chusiang.gitbooks.io/automate-with-ansible/content/07.how-to-practive-the-ansible-with-jupyter1.html)」一文，課堂上不會對 Jupyter 上有多加著墨。
 
 ### 進階班
 
