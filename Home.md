@@ -1,3 +1,5 @@
+# Devops 人一定要知道的持續交付技巧 ansible & gitlab ci 實戰演練
+
 ## 主題簡介
 
 **Ansible** 是個與 Puppet, Salt, Chef 並列其四的 Infrastructure as Code 組態設定工具，其簡單易用的特性讓人愛不釋手；GitLab 是業界常見的 Git 私有版本控制服務，搭配其 **GitLab CI** 更能建立屬於自己的發佈流程。
