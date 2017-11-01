@@ -1,4 +1,4 @@
-# Devops 人一定要知道的持續交付技巧 - Ansible & Gitlab CI 實戰演練
+# DevOps 人一定要知道的持續交付技巧 - Ansible & Gitlab CI 實戰演練
 
 ## 講者簡介
 
