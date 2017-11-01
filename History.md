@@ -2,5 +2,5 @@
 
 ## 開課紀錄
 
-1. 2017/10/15 [DigitalOcean Hsinchu](https://www.meetup.com/DigitalOceanHsinchu/events/243518189/)
+1. 2017/10/15 [DigitalOcean Hsinchu](https://www.meetup.com/DigitalOceanHsinchu/events/243518189/) [[slides]](https://www.slideshare.net/freezejonny/continuous-delivery-workshop-with-ansible-x-gitlab-ci)
 1. 2017/11/11 [Study-Area Tainan](https://studyarea.kktix.cc/events/54eabc9a)
