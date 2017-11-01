@@ -30,4 +30,6 @@
 1. 進階使用者請事先安裝好 Docker v1.7.0+；若對 Docker 不熟，但對 Docker 有興趣的伙伴可參考凍仁先前的簡報「[前端工程師一定要知道的 Docker 虛擬化容器技巧](http://note.drx.tw/2016/07/virtualization-with-docker-container-basic-for-f2e.html)」。
 2. 若以上課題都難不倒您，還請參考「[怎麼用 Jupyter 操控 Ansible？(Managed node) | 現代 IT 人一定要知道的 Ansible 自動化組態技巧](https://chusiang.gitbooks.io/automate-with-ansible/content/08.how-to-practive-the-ansible-with-jupyter2.html)」一文，試著用 1 個 Control Machine 控制另外 2 個 Managed nodes。
 
-您能學多少，完全看您事前投入多少。加油！
+您能學多少，完全看您事前投入多少。
+
+加油！
